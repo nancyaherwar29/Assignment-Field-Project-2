@@ -1,0 +1,4 @@
+num = int(input("Enter a number: "))
+print("Hexadecimal format:", hex(num))
+print("Binary format:", bin(num))
+
